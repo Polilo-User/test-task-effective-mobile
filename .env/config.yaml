@@ -1,0 +1,2 @@
+http_port: "8080"
+postgres_dsn: "postgresql://app_user:root@postgres:5432/app_db?sslmode=disable"
